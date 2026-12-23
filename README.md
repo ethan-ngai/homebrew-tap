@@ -1,9 +1,9 @@
 # Homebrew tap
 
-Casks for [Ember](https://github.com/ethan-ngai/ember), a menu bar app that dims the MacBook keyboard below the macOS minimum.
+Homebrew packages for my projects.
 
 ```sh
-brew install --cask ethan-ngai/tap/ember
+brew install --cask ethan-ngai/tap/<name>
 ```
 
-The cask is added with Ember's first release.
+Apps are in `Casks`, command line tools in `Formula`. For the latter, leave out `--cask`.
