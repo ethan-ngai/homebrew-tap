@@ -1,6 +1,6 @@
 cask "ember" do
-  version "1.0"
-  sha256 "eb69cad90f74c1fca64682bf01a53ea1b907fa9646cc5ebfbdebfd7036137b2a"
+  version "1.0.1"
+  sha256 "c22e6fb3432030aca4a30dab82891274c4b7711004c6106eb0ed77caeca32a6e"
 
   url "https://github.com/ethan-ngai/ember/releases/download/v#{version}/Ember.dmg"
   name "Ember"
